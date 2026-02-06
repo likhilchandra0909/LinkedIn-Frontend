@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* optional global reset */
+* {
+  padding: 0;
+  box-sizing: border-box;
+}
